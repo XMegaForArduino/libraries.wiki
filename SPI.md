@@ -1,4 +1,6 @@
-# XSP Library - SPI via 'SPIC' (typically pins 11-13)
+# XSP Library - SPI via 'SPIC'
+
+(typically this will be on pins 11-13, similar to an Arduino)
 
 This is the SPI library, formerly known as 'SPI'.
 
