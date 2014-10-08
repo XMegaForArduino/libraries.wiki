@@ -1,4 +1,4 @@
-# XSD Library - SD Card
+# XSD Library - SD Card library for xmega
 
 This is the SD Card library, formerly known as 'SD'.
 
