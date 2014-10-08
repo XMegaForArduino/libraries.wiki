@@ -1,4 +1,4 @@
-# XSP Library - SPI via 'SPIC'
+# XSPI Library - SPI via 'SPIC' for xmega
 
 (typically this will be on pins 11-13, similar to an Arduino)
 
