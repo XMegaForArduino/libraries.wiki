@@ -10,6 +10,8 @@ These are the current libraries:
 
 [XSPI](SPI) - SPI library (using SPIC), from Arduino 1.05 and adapted to xmega
 
-
-
-
+<br>
+## Additional Information
+<br>
+Additional information on Arduino libraries can be found in a guide to [Arduino Libraries](http://arduino.cc/en/Guide/Libraries) on the Arduino web site.
+<br>
