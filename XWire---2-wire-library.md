@@ -2,7 +2,7 @@
 
 Low-level API functions:
 
-<samp>
+<pre>
   void twi_init(TWI_t *);
   void twi_shutdown(TWI_t *);
   void twi_setAddress(TWI_t *, uint8_t);
@@ -14,13 +14,13 @@ Low-level API functions:
   void twi_reply(TWI_t *, uint8_t);
   void twi_stop(TWI_t *);
   void twi_releaseBus(TWI_t *);
-</samp>
+</pre>
 
 Note that parameters differ from Arduino 'reference' implementation, specifically the addition of the first parameter, the 'TWI_t *', that indicates which of the TWI interfaces you use.  As an example, you would initialize 'TWIE' by calling the 'twi_init' function, passing the address of the TWIE interface:
 
-<samp>
+<pre>
   twi_init(&(TWIE));
-</samp>
+</pre>
 
 You can use multiple TWI interfaces at the same time this way, in either master or slave mode.
 
