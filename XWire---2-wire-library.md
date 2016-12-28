@@ -20,8 +20,8 @@ The following is a list of low-level 'TWI' API functions that are supported:
   void twi_setAddress(TWI_t *pTWI, uint8_t addr);
   uint8_t twi_readFrom(TWI_t *pTWI, uint8_t addr, uint8_t *pBuf,
                        uint8_t cbBuf, uint8_t fStop, uint16_t wTimeout);
-  uint8_t twi_writeTo(TWI_t *pTWI, uint8_t addr, const uint8_t *pBuf, uint8_t cbBuf,
-                      uint8_t fWait, uint8_t fStop);
+  uint8_t twi_writeTo(TWI_t *pTWI, uint8_t addr, const uint8_t *pBuf,
+                      uint8_t cbBuf, uint8_t fWait, uint8_t fStop);
   uint8_t twi_transmit(TWI_t *pTWI, const uint8_t *pBuf, uint8_t cbBuf);
   void twi_attachSlaveRxEvent(TWI_t *pTWI,
                              void (*cbRX)(TWI_t *pTWI, void *pCtxt,
