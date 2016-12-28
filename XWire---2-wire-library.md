@@ -2,7 +2,7 @@
 
 ## High-level API functions:
 
-For maximum compatibility, the XWire library retains the same names and API as the original 'Wire' library, with the exception of the constructor.  You must pass the register address of the appropriate TWI interface as a 'TWI_t' as the only parameter to the constructor, as follows:
+For maximum compatibility, the XWire library retains the same names and API as the original 'Wire' library, with the exception of the constructor.  You must pass the register address of the appropriate TWI interface as a 'TWI_t *', the only parameter to the constructor, as follows:
 
 <pre>
   TwoWire XWire(&(TWI_DEFAULT));
