@@ -20,12 +20,12 @@ The following is a list of low-level 'TWI' API functions that are supported:
   void twi_setAddress(TWI_t *pTWI, uint8_t addr);
   uint8_t twi_readFrom(TWI_t *pTWI, uint8_t addr, uint8_t *pBuf,
                        uint8_t cbBuf, uint8_t fStop, uint16_t wTimeout);
-  uint8_t twi_writeTo(TWI_t *pTWI, uint8_t addr, uint8_t *pBuf, uint8_t cbBuf,
+  uint8_t twi_writeTo(TWI_t *pTWI, uint8_t addr, const uint8_t *pBuf, uint8_t cbBuf,
                       uint8_t fWait, uint8_t fStop);
   uint8_t twi_transmit(TWI_t *pTWI, const uint8_t *pBuf, uint8_t cbBuf);
   void twi_attachSlaveRxEvent(TWI_t *pTWI,
                              void (*cbRX)(TWI_t *pTWI, void *pCtxt,
-                                          uint8_t *pBuf, int cbBuf),
+                                          const uint8_t *pBuf, int cbBuf),
                               void *pCtxt0 );
   void twi_attachSlaveTxEvent(TWI_t *pTWI,
                               void (*cbTX)(TWI_t *pTWI, void *pCtxt),
@@ -130,14 +130,14 @@ For SLAVE mode, this function attaches a receive callback function (and context 
 <pre>
   void twi_attachSlaveRxEvent(TWI_t *pTWI,
                               void (*cbRX)(TWI_t *pTWIcb, void *pCtxtcb,
-                                          uint8_t *pBuf, int cbBuf),
+                                           const uint8_t *pBuf, int cbBuf),
                               void *pCtxt );
 
   pTWI - pointer to TWI_t for the TWI register (example: '&(TWIC)')
   cbTX - callback for TX event
          pTWIcb - pointer to TWI_t passed to the callback
          pTWIcb - context pointer passed to the callback
-         pBuf - pointer to the buffer containing the read-in bytes
+         pBuf - pointer to the buffer containing the received data
          cbBuf - length of read buffer (number of bytes read)
   pCtxt - pointer to 'context' (implementation-defined)
 </pre>
